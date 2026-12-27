@@ -1,0 +1,120 @@
+.page_background {
+    background-image: url(/static/pictures/_japan_1.webp);
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+
+@media(max-width:768px) {
+    .picture_about_me {
+        float: none !important;
+        margin: 0 auto !important;
+        margin-bottom: 15px !important;
+    }
+
+    .carousel_picture {
+        height: 230px !important;
+    }
+}
+
+@media(max-width: 992px) {
+    .page_background {
+        background-image: none;
+        background-color: rgb(255, 239, 242);
+    }
+
+    .page_block {
+        padding: 30px !important;
+    }
+
+    .picture {
+        width: 100% !important;
+        height: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    .mini-block_navigation {
+        padding: 8px 16px !important;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        z-index: 1000;
+        background-color: #f8f9fa;
+        left: 0;
+        right: 0;
+        padding: 16px;
+        border-bottom: 5px solid black;
+    }
+
+    .active {
+        border-radius: 10px !important;
+    }
+}
+
+.page_block {
+    background-color: rgb(255, 239, 242);
+    border-radius: 16px;
+    font-size: 18px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+.carousel_picture {
+    height: 480px;
+    border-radius: 16px;
+}
+
+.picture {
+    border-radius: 16px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.picture_about_me {
+    border-radius: 100%;
+    display: block;
+    float: left;
+    width: 300px;
+    height: auto;
+    margin: 0 35px 15px 0;
+}
+
+.inside_mane_picture {
+    text-align: center;
+}
+
+.header {
+    text-align: center;
+}
+
+.active {
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+}
+
+.active:hover {
+    color: white;
+}
+
+.icon_navigation {
+    color: red;
+    border: 1px solid red;
+    border-radius: 100%;
+    padding: 10px;
+}
+
+.font_navigation {
+    font-size: 20px;
+}
